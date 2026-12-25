@@ -4,7 +4,7 @@ Een multiplayer VR-spel voor **Meta Quest 3**. Je beweegt met je armen als een a
 
 **[Download de APK](https://github.com/ikbenyfer/ape-bending/releases)**
 
-> Dit is een eerste testversie. Er zitten nog fouten in.
+> Dit is een testversie. Er zitten nog fouten in.
 
 ## Installeren
 
@@ -19,10 +19,12 @@ Een multiplayer VR-spel voor **Meta Quest 3**. Je beweegt met je armen als een a
 |---|---|
 | Bewegen | Duw je met je handen af tegen de grond en de muren |
 | Magie maken | Houd grip vast |
-| Bal gooien | Houd grip vast, gooi je hand naar voren en laat los |
+| Kiezen wat je gaat doen | Op het grote bord op het startplatform |
+| Van element wisselen | Bij een elementenbord, zo vaak je wilt |
+| Bal gooien | Houd grip vast, gooi echt en laat grip los |
 | Boog | Houd met twee handen grip vast en trek één hand naar achteren |
 | Alle 64 moves | Staan met uitleg op het grote bord bij de training |
 
-Je kiest zelf je eerste element. Heb je dat helemaal onder de knie, dan kies je het volgende.
+Alle vier de elementen zijn vanaf het begin open. De aanvallen speel je vrij door beter te worden in een element.
 
 De broncode staat niet in deze repository.
