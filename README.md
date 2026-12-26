@@ -18,12 +18,14 @@ Een multiplayer VR-spel voor **Meta Quest 3**. Je beweegt met je armen als een a
 | Actie | Zo doe je het |
 |---|---|
 | Bewegen | Duw je met je handen af tegen de grond en de muren |
-| Magie maken | Houd grip vast |
+| Magie maken | Houd grip vast en beweeg: je ziet je aanval groeien |
 | Kiezen wat je gaat doen | Op het grote bord op het startplatform |
 | Van element wisselen | Bij een elementenbord, zo vaak je wilt |
 | Bal gooien | Houd grip vast, gooi echt en laat grip los |
 | Boog | Houd met twee handen grip vast en trek één hand naar achteren |
-| Alle 64 moves | Staan met uitleg op het grote bord bij de training |
+| Alle 64 moves | Staan met uitleg op het grote bord bij de training. Daar kun je ze allemaal uitproberen |
+| Levelen | Gebruik je aanvallen en versla vijanden. Op het levelbord zie je wat je vrijspeelt |
+| Terug naar het hoofdeiland | Loop door de poort "MAIN ISLAND" |
 
 Alle vier de elementen zijn vanaf het begin open. De aanvallen speel je vrij door beter te worden in een element.
 
