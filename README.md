@@ -25,6 +25,8 @@ Een multiplayer VR-spel voor **Meta Quest 3**. Je beweegt met je armen als een a
 | Boog | Houd met twee handen grip vast en trek één hand naar achteren |
 | Alle 64 moves | Staan met uitleg op het grote bord bij de training. Daar kun je ze allemaal uitproberen |
 | Levelen | Gebruik je aanvallen en versla vijanden. Op het levelbord zie je wat je vrijspeelt |
+| Nog een aanval doen | Doe je hand open en houd grip opnieuw vast. Eén keer grip is één aanval |
+| Updaten | Druk op de updateknop rechtsboven op het grote bord |
 | Terug naar het hoofdeiland | Loop door de poort "MAIN ISLAND" |
 
 Alle vier de elementen zijn vanaf het begin open. De aanvallen speel je vrij door beter te worden in een element.
