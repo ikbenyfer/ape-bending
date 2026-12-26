@@ -23,7 +23,7 @@ Een multiplayer VR-spel voor **Meta Quest 3**. Je beweegt met je armen als een a
 | Van element wisselen | Bij een elementenbord, zo vaak je wilt |
 | Bal gooien | Houd grip vast, gooi echt en laat grip los |
 | Boog | Houd met twee handen grip vast en trek één hand naar achteren |
-| Alle 64 moves | Staan met uitleg op het grote bord bij de training. Daar kun je ze allemaal uitproberen |
+| Alle 64 moves | Staan met uitleg op het grote bord bij de training. Daar kun je ze allemaal uitproberen. Kies je er een, dan werkt alleen die aanval, tot je er nog een keer op drukt |
 | Levelen | Gebruik je aanvallen en versla vijanden. Op het levelbord zie je wat je vrijspeelt |
 | Nog een aanval doen | Doe je hand open en houd grip opnieuw vast. Eén keer grip is één aanval |
 | Updaten | Druk op de updateknop rechtsboven op het grote bord |
