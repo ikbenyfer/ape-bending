@@ -1,4 +1,4 @@
-# Ape Bending
+# Mystic Apes
 
 Een multiplayer VR-spel voor **Meta Quest 3**. Je beweegt met je armen als een aap en bestuurt vuur, water, aarde en lucht met je eigen handbewegingen.
 
@@ -10,8 +10,8 @@ Een multiplayer VR-spel voor **Meta Quest 3**. Je beweegt met je armen als een a
 
 1. Zet de ontwikkelaarsmodus aan voor je headset (Meta Horizon-app op je telefoon).
 2. Sluit de headset met een USB-kabel aan en sta USB-foutopsporing toe.
-3. `adb install -r ApeBending-Quest.apk`, of sleep de APK in SideQuest.
-4. Start het spel via **Bibliotheek > Onbekende bronnen > Ape Bending**.
+3. `adb install -r MysticApes-Quest.apk`, of sleep de APK in SideQuest.
+4. Start het spel via **Bibliotheek > Onbekende bronnen > Mystic Apes**.
 
 ## Zo speel je
 
@@ -28,7 +28,8 @@ Een multiplayer VR-spel voor **Meta Quest 3**. Je beweegt met je armen als een a
 | Nog een aanval doen | Doe je hand open en houd grip opnieuw vast. Eén keer grip is één aanval |
 | Awakening | Pas bij 100% mastery van je element: breng je vuisten voor je borst bij elkaar en houd met beide handen grip én trigger vast |
 | Zwaard | Houd grip vast en zwaai opzij. Houd grip vast en blijf slaan |
-| Sub-elementen | Elk element heeft er twee, op level 25 en 35. Kies ze bij het elementenbord: vier aanvallen veranderen, de bewegingen blijven hetzelfde |
+| Sub-elementen | Elk element heeft er twee, op level 25 en 35. Kies ze bij het elementenbord of in het menu (Y of de menuknop) bij **Element**. Al je aanvallen krijgen een andere vorm en vier doen iets anders. De bewegingen blijven hetzelfde |
+| Vliegen | Maak Flame Wings of Air Glide en sla met je armen omlaag om omhoog te gaan |
 | 100% mastery | Je doet 25% meer schade. Sub-elementen hebben hun eigen mastery |
 | Op water lopen | Kies water en speel Ice Control vrij |
 | Je naam kiezen | Druk bij de kledingkast op **Change name**. Gebruik niet je echte naam |
@@ -39,3 +40,5 @@ Een multiplayer VR-spel voor **Meta Quest 3**. Je beweegt met je armen als een a
 Alle vier de elementen zijn vanaf het begin open. De aanvallen speel je vrij door beter te worden in een element.
 
 De broncode staat niet in deze repository.
+
+Dit spel heette eerst Ape Bending. Het is een onafhankelijk spel en hoort niet bij een film, serie of ander spel.
