@@ -26,6 +26,10 @@ Een multiplayer VR-spel voor **Meta Quest 3**. Je beweegt met je armen als een a
 | Alle 64 moves | Staan met uitleg op het grote bord bij de training. Daar kun je ze allemaal uitproberen. Kies je er een, dan werkt alleen die aanval, tot je er nog een keer op drukt |
 | Levelen | Gebruik je aanvallen en versla vijanden. Op het levelbord zie je wat je vrijspeelt |
 | Nog een aanval doen | Doe je hand open en houd grip opnieuw vast. Eén keer grip is één aanval |
+| Awakening | Pas bij 100% mastery van je element: houd met beide handen grip én trigger vast en steek je vuisten hoog in de lucht |
+| Op water lopen | Kies water en speel Ice Control vrij |
+| Je naam kiezen | Druk bij de kledingkast op **Change name**. Gebruik niet je echte naam |
+| Andere knop voor magie | Kies bij Settings grip, trigger of allebei |
 | Updaten | Druk op de updateknop rechtsboven op het grote bord |
 | Terug naar het hoofdeiland | Loop door de poort "MAIN ISLAND" |
 
