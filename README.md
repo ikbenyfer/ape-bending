@@ -31,7 +31,7 @@ Een multiplayer VR-spel voor **Meta Quest 3**. Je beweegt met je armen als een a
 | Sub-elementen | Elk element heeft er twee, op level 25 en 35. Kies ze bij het elementenbord of in het menu (Y of de menuknop) bij **Element**. Al je aanvallen krijgen een andere vorm en vier doen iets anders. De bewegingen blijven hetzelfde |
 | Vliegen | Maak Flame Wings of Air Glide en sla met je armen omlaag om omhoog te gaan |
 | 100% mastery | Je doet 25% meer schade. Sub-elementen hebben hun eigen mastery |
-| Op water lopen | Kies water en speel Ice Control vrij |
+| Op water lopen | Kies water en speel Ice Control vrij. Onder je voeten bevriest het water |
 | Je naam kiezen | Druk bij de kledingkast op **Change name**. Gebruik niet je echte naam |
 | Andere knop voor magie | Kies bij Settings grip, trigger of allebei |
 | Klimmen | Zet je hand tegen een muur: hij blijft vastzitten. Trek jezelf omhoog en zet je andere hand hoger. Hoe vast, kies je bij Settings met **Wall grip** |
@@ -41,10 +41,15 @@ Een multiplayer VR-spel voor **Meta Quest 3**. Je beweegt met je armen als een a
 | Sub-element masteren | Doe de vier quests (Menu > **Mastery** > **Sub-elements**). Loop bij de tempel van je element door de poort naar de tempel van je sub-element en win daar de proef |
 | De wereld verkennen | De wereld is ruim 6,5 km breed. De vier elementen hebben de grootste gebieden. Langs de rand ligt voor elk sub-element een kleiner gebied. Op de kaart reis je terug naar plekken waar je al bent geweest |
 | Bomen en rotsen slopen | In de open wereld gaan bomen, rotsen en kristallen stuk als je ze raakt met je aanvallen. Na 20 seconden groeit er een op een willekeurige andere plek. Elke nieuwe wereld ziet er anders uit |
+| Nieuwe map | Elke maandag staan de plekken en gebouwen ergens anders. Je hoeft daar niets voor te updaten |
+| Dag en nacht | In de open wereld is het ongeveer 13 minuten dag en 7 minuten nacht |
+| Meer XP | Versla snel achter elkaar vijanden (tot x2), speel met vrienden, speel 's nachts, of speel in het weekend (dan is alles dubbel) |
+| Element op het hoogste level | Dat is level 50. Je XP gaat dan naar je andere elementen. Boven level 35 krijg je per level 1% meer schade |
+| Sterk en zwak | Elk element en sub-element is ergens sterk tegen en kan ergens tegen. Je ziet het op het levelbord |
+| Zwemmen | Duw het water weg met de binnenkant van je hand |
 | Eindbazen vinden | Bij elke baas staat een heel hoge paal met een lichtstraal, die je van kilometers ver ziet |
-| Een rift sluiten | In de open wereld gaat af en toe een portaal met een lichtstraal open. Versla de wezens die eruit komen, dan gaat het dicht. Een open rift staat ook op de kaart |
-| Lopen met een wapen | Met een zwaard, schild of hamer vast kun je gewoon op je handen lopen |
-| Lightning Hammer | Kies het sub-element Lightning en haal 100% mastery. Houd grip vast en maak een uppercut: de hamer komt in je hand. Gooi hem en hij komt terug, met één bliksem waar hij de grond of een vijand raakt. Houd hem boven je hoofd en je stijgt op |
+| Een rift sluiten | In de open wereld kan een portaal met een lichtstraal opengaan. Na elke rift is het 10 minuten rustig, daarna is er elke minuut 10% kans. Versla de wezens die eruit komen, dan gaat het dicht. Een open rift staat ook op de kaart |
+| Lopen met een wapen | Met een zwaard of schild vast kun je gewoon op je handen lopen |
 | Opdrachten | Elke dag drie nieuwe: Menu > **Quests**, of het bord op het hoofdeiland |
 | Cosmetics en huisdieren | Menu > **Look**. Je speelt ze vrij door te spelen. Er zijn 60 gouden bananen verstopt |
 | Menu's aanwijzen | Met je hoofdhand. Kies links of rechts bij Settings met **Main hand** |
