@@ -34,8 +34,16 @@ Een multiplayer VR-spel voor **Meta Quest 3**. Je beweegt met je armen als een a
 | Op water lopen | Kies water en speel Ice Control vrij |
 | Je naam kiezen | Druk bij de kledingkast op **Change name**. Gebruik niet je echte naam |
 | Andere knop voor magie | Kies bij Settings grip, trigger of allebei |
+| Klimmen | Zet je hand tegen een muur: hij blijft vastzitten. Trek jezelf omhoog en zet je andere hand hoger. Hoe vast, kies je bij Settings met **Wall grip** |
+| Praten | Menu > **Multiplayer** > **Players and voice**. De microfoon staat uit tot jij hem aanzet |
+| Iemand muten of blokkeren | Op dezelfde pagina. Bij blokkeren horen jullie elkaar niet meer, en in jouw kamer komt die speler niet meer binnen |
+| Mastery-quests van sub-elementen | Menu > **Mastery** > **Sub-elements** |
 | Updaten | Druk op de updateknop rechtsboven op het grote bord |
 | Terug naar het hoofdeiland | Loop door de poort "MAIN ISLAND" |
+
+## Veilig praten
+
+Praat alleen met mensen die je kent of vertrouwt. Vertel nooit je echte naam, adres, school of telefoonnummer. Doet iemand vervelend? Druk op **Block** en vertel het een ouder. In een openbare kamer horen spelers bij jou in de buurt je, in een privékamer iedereen. Het spel neemt je stem niet op.
 
 Alle vier de elementen zijn vanaf het begin open. De aanvallen speel je vrij door beter te worden in een element.
 
