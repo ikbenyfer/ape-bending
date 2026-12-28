@@ -36,8 +36,13 @@ Een multiplayer VR-spel voor **Meta Quest 3**. Je beweegt met je armen als een a
 | Andere knop voor magie | Kies bij Settings grip, trigger of allebei |
 | Klimmen | Zet je hand tegen een muur: hij blijft vastzitten. Trek jezelf omhoog en zet je andere hand hoger. Hoe vast, kies je bij Settings met **Wall grip** |
 | Praten | Menu > **Multiplayer** > **Players and voice**. De microfoon staat uit tot jij hem aanzet |
+| Elkaar altijd horen | Kies op dezelfde pagina dezelfde **Voice group**. Dan hoor je elkaar in de hele wereld, zolang jullie in dezelfde kamer zitten |
 | Iemand muten of blokkeren | Op dezelfde pagina. Bij blokkeren horen jullie elkaar niet meer, en in jouw kamer komt die speler niet meer binnen |
-| Mastery-quests van sub-elementen | Menu > **Mastery** > **Sub-elements** |
+| Sub-element masteren | Doe de vier quests (Menu > **Mastery** > **Sub-elements**). Loop bij de tempel van je element door de poort naar de tempel van je sub-element en win daar de proef |
+| De wereld verkennen | De wereld is ruim 6,5 km breed. Buiten de vier elementgebieden ligt voor elk sub-element een eigen gebied. Op de kaart reis je terug naar plekken waar je al bent geweest |
+| Opdrachten | Elke dag drie nieuwe: Menu > **Quests**, of het bord op het hoofdeiland |
+| Cosmetics en huisdieren | Menu > **Look**. Je speelt ze vrij door te spelen. Er zijn 60 gouden bananen verstopt |
+| Menu's aanwijzen | Met je hoofdhand. Kies links of rechts bij Settings met **Main hand** |
 | Updaten | Druk op de updateknop rechtsboven op het grote bord |
 | Terug naar het hoofdeiland | Loop door de poort "MAIN ISLAND" |
 
