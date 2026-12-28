@@ -39,7 +39,12 @@ Een multiplayer VR-spel voor **Meta Quest 3**. Je beweegt met je armen als een a
 | Elkaar altijd horen | Kies op dezelfde pagina dezelfde **Voice group**. Dan hoor je elkaar in de hele wereld, zolang jullie in dezelfde kamer zitten |
 | Iemand muten of blokkeren | Op dezelfde pagina. Bij blokkeren horen jullie elkaar niet meer, en in jouw kamer komt die speler niet meer binnen |
 | Sub-element masteren | Doe de vier quests (Menu > **Mastery** > **Sub-elements**). Loop bij de tempel van je element door de poort naar de tempel van je sub-element en win daar de proef |
-| De wereld verkennen | De wereld is ruim 6,5 km breed. Buiten de vier elementgebieden ligt voor elk sub-element een eigen gebied. Op de kaart reis je terug naar plekken waar je al bent geweest |
+| De wereld verkennen | De wereld is ruim 6,5 km breed. De vier elementen hebben de grootste gebieden. Langs de rand ligt voor elk sub-element een kleiner gebied. Op de kaart reis je terug naar plekken waar je al bent geweest |
+| Bomen en rotsen slopen | In de open wereld gaan bomen, rotsen en kristallen stuk als je ze raakt met je aanvallen. Na 20 seconden groeit er een op een willekeurige andere plek. Elke nieuwe wereld ziet er anders uit |
+| Eindbazen vinden | Bij elke baas staat een heel hoge paal met een lichtstraal, die je van kilometers ver ziet |
+| Een rift sluiten | In de open wereld gaat af en toe een portaal met een lichtstraal open. Versla de wezens die eruit komen, dan gaat het dicht. Een open rift staat ook op de kaart |
+| Lopen met een wapen | Met een zwaard, schild of hamer vast kun je gewoon op je handen lopen |
+| Lightning Hammer | Kies het sub-element Lightning en haal 100% mastery. Houd grip vast en maak een uppercut: de hamer komt in je hand. Gooi hem en hij komt terug, met één bliksem waar hij de grond of een vijand raakt. Houd hem boven je hoofd en je stijgt op |
 | Opdrachten | Elke dag drie nieuwe: Menu > **Quests**, of het bord op het hoofdeiland |
 | Cosmetics en huisdieren | Menu > **Look**. Je speelt ze vrij door te spelen. Er zijn 60 gouden bananen verstopt |
 | Menu's aanwijzen | Met je hoofdhand. Kies links of rechts bij Settings met **Main hand** |
