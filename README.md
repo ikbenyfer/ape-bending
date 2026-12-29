@@ -28,7 +28,7 @@ Een multiplayer VR-spel voor **Meta Quest 3**. Je beweegt met je armen als een a
 | Nog een aanval doen | Doe je hand open en houd grip opnieuw vast. Eén keer grip is één aanval |
 | Awakening | Pas bij 100% mastery van je element: breng je vuisten voor je borst bij elkaar en houd met beide handen grip én trigger vast |
 | Zwaard | Houd grip vast en zwaai opzij. Houd grip vast en blijf slaan |
-| Sub-elementen | Elk element heeft er twee, op level 25 en 35. Kies ze bij het elementenbord of in het menu (Y of de menuknop) bij **Element**. Al je aanvallen krijgen een andere vorm en vier doen iets anders. De bewegingen blijven hetzelfde |
+| Sub-elementen | Elk element heeft er twee, op level 25 en 35. Bij Fire is Lava de eerste en Lightning de tweede. Kies ze bij het elementenbord of in het menu (Y of de menuknop) bij **Element**. Al je aanvallen krijgen een andere vorm en vier doen iets anders. De bewegingen blijven hetzelfde |
 | Vliegen | Maak Flame Wings of Air Glide en sla met je armen omlaag om omhoog te gaan |
 | 100% mastery | Je doet 25% meer schade. Sub-elementen hebben hun eigen mastery |
 | Op water lopen | Kies water en speel Ice Control vrij. Onder je voeten bevriest het water |
@@ -43,7 +43,7 @@ Een multiplayer VR-spel voor **Meta Quest 3**. Je beweegt met je armen als een a
 | Bomen en rotsen slopen | In de open wereld gaan bomen, rotsen en kristallen stuk als je ze raakt met je aanvallen. Na 20 seconden groeit er een op een willekeurige andere plek. Elke nieuwe wereld ziet er anders uit |
 | Nieuwe map | Elke maandag staan de plekken en gebouwen ergens anders. Je hoeft daar niets voor te updaten |
 | Dag en nacht | In de open wereld is het ongeveer 13 minuten dag en 7 minuten nacht |
-| Meer XP | Versla snel achter elkaar vijanden (tot x2), speel met vrienden, speel 's nachts, of speel in het weekend (dan is alles dubbel) |
+| Meer XP | Hangt af van je spelerlevel, afgerond op vijf. Level 73 geeft x1,75 |
 | Element op het hoogste level | Dat is level 50. Je XP gaat dan naar je andere elementen. Boven level 35 krijg je per level 1% meer schade |
 | Sterk en zwak | Elk element en sub-element is ergens sterk tegen en kan ergens tegen. Je ziet het op het levelbord |
 | Zwemmen | Duw het water weg met de binnenkant van je hand |
