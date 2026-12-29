@@ -47,7 +47,9 @@ Een multiplayer VR-spel voor **Meta Quest 3**. Je beweegt met je armen als een a
 | Element op het hoogste level | Dat is level 50. Je XP gaat dan naar je andere elementen. Boven level 35 krijg je per level 1% meer schade |
 | Sterk en zwak | Elk element en sub-element is ergens sterk tegen en kan ergens tegen. Je ziet het op het levelbord |
 | Zwemmen | Duw het water weg met de binnenkant van je hand |
-| Eindbazen vinden | Bij elke baas staat een heel hoge paal met een lichtstraal, die je van kilometers ver ziet |
+| Eindbazen vinden | Bij elke baas staat een heel hoge lichtstraal, die je van kilometers ver ziet. Camps, tempels en gouden bananen hebben een kleine lichtstraal |
+| De kaart | Je bent de witte pijl: hij wijst waar je heen kijkt |
+| Zonder controllers | Zet bij Settings **Hand tracking** aan. Normaal staat dat uit |
 | Een rift sluiten | In de open wereld kan een portaal met een lichtstraal opengaan. Na elke rift is het 10 minuten rustig, daarna is er elke minuut 10% kans. Versla de wezens die eruit komen, dan gaat het dicht. Een open rift staat ook op de kaart |
 | Lopen met een wapen | Met een zwaard of schild vast kun je gewoon op je handen lopen |
 | Opdrachten | Elke dag drie nieuwe: Menu > **Quests**, of het bord op het hoofdeiland |
